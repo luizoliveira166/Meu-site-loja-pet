@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="shortcut icon" href="../../assets/logo.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="left-container">
+            <header id="header-container">
+                <img src="../../assets/logo.jpg" alt="logo" width="36" height="36">
+                <h1 id="header-title">Bobbie Goods</h1>
+            </header>
+
+            <main>
+                <div id="subtitle-page">
+                    <h2 id="welcome-text">Holla, <br> Welcome Back!</h2>
+                    <p>Hey, welcome back to your special place!</p>
+                </div>
+
+                <form onsubmit="alert('enviado!')">
+
+                    <div class="input-container">
+                        <label>Email:</label>
+                        <input class="input-text" type="email" placeholder="Digite seu e-mail!" required>
+                    </div>
+
+                    <div class="input-container">
+                        <Label>Senha:</Label>
+                        <input class="input-text" type="password" placeholder="Digite sua senha!" required>
+                    </div>
+
+                    <div id="subtitle-login">
+
+                        <div id="checkbox-container">
+                            <input type="checkbox">
+                            <label id="remember-label">Remember-me</label>
+                        </div>
+
+                        <a id="forgot-password" href="../esqueceuSenha/index.html"> Forgot Password</a>
+                    </div>
+                    <button id="btn-signin" type="submit">Sign In</button>
+                </form>
+            </main>
+
+            <footer>
+                <p id="acount-text">
+                    Don't have an account? <a id="create-account-link" href="../login/index.html"> Sign Up</a>
+                </p>
+            </footer>
+        </div>
+
+
+        <div id="right-container"></div>
+    </div>
+</body>
+
+</html>
