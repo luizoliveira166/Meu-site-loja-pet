@@ -1,0 +1,143 @@
+ /* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #a59fb9;
+  min-height: 100vh;
+  padding: 16px;
+  color: #333;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  background-image: url("../Tela_de_Cadastro/assets/img/freepik__tela-inteira-de-grama-verde-vibrante-detalhe-de-lm__78147.png");
+  background-size: cover;        /* cobre a tela inteira */
+  background-position: center;   /* centraliza */
+  background-repeat: no-repeat;  /* não repete */
+
+  background-attachment: fixed;  /* opcional: efeito “parallax” */
+}
+
+
+/* HEADER */
+h1 {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pata {
+  font-size: 2em;   /* 2x maior */
+  color: white;      /* branco */
+}
+
+.petcamp {
+  text-align: center;
+  color: white;
+  margin-bottom: 24px;
+}
+
+.petcamp h1 {
+  font-size: 2rem;
+}
+
+.petcamp p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* LAYOUT MOBILE FIRST */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* IMAGEM */
+.image-area img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* FORMULÁRIO */
+.container {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* CAMPOS */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* BOTÃO */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4b3493;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+
+  .image-area img {
+    height: 100%;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}

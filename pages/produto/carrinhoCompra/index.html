@@ -1,0 +1,182 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../../../assets/img/logoicone.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <h1>Finalizar compra</h1>
+  <p>Preencha os dados com segurança</p>
+  <h2><span class="pata">🐾</span> PetCamp</h2>
+</header>
+
+ 
+
+<main class="checkout">
+
+  <!-- PRODUTO -->
+  <section class="produto">
+
+    <!-- controles -->
+    <input type="radio" name="slide" id="slide1" checked>
+    <input type="radio" name="slide" id="slide2" checked>
+    <input type="radio" name="slide" id="slide3"checked>
+
+    <div class="carousel">
+      <div class="slides">
+        
+        <img src="../../../assets/img/freepik__a-gray-cat-sleeps-on-top-of-a-gray-fabric-cat-hous__37754.png" width="500" height="500"  alt="Produto 1">
+        <img src="../../../assets/img/casinhadegato.png" width="500" height="500" alt="Produto 2">
+        <br>
+        <img src="../../../assets/img/casinhadegato.png" width="500" height="500" alt="Produto 3">
+      </div>
+    </div>
+
+    <div class="indicadores">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+    </div>
+
+    <div class="info-produto">
+      <h2>Casinha de Gato</h2>
+
+      <span class="preco">R$ 299,90</span>
+    </div>
+
+  </section>
+
+  <!-- FORMULÁRIO -->
+   <section class="form-checkout">
+
+  <h2>Dados do comprador</h2>
+
+  <div class="campo">
+    <label>Nome completo</label>
+    <input type="text" name="nome" placeholder="Seu nome completo" required>
+  </div>
+
+  <div class="campo">
+    <label>Email</label>
+    <input type="email" name="email" placeholder="seu@email.com" required>
+  </div>
+
+  <div class="campo">
+    <label>Telefone / WhatsApp</label>
+    <input type="tel" name="telefone" placeholder="(11) 99999-9999" required>
+  </div>
+
+  <h2>Endereço de entrega</h2>
+
+  <div class="campo">
+    <label>Endereço</label>
+    <input type="text" name="endereco" placeholder="Rua, número e complemento" required>
+  </div>
+
+  <div class="linha">
+    <div class="campo">
+      <label>Cidade</label>
+      <input type="text" name="cidade" required>
+    </div>
+
+    <div class="campo">
+      <label>CEP</label>
+      <input type="text" name="cep" placeholder="00000-000" required>
+    </div>
+  </div>
+
+  <h2>Produto</h2>
+
+<div class="campo">
+  <label>Escolha a cor da casinha</label>
+
+  <div class="opcoes-cor">
+    <label class="opcao-cor">
+      <input type="radio" name="cor" value="bege" checked>
+      <span class="bolinha bege"></span>
+      Bege
+    </label>
+
+    <label class="opcao-cor">
+      <input type="radio" name="cor" value="cinza">
+      <span class="bolinha cinza"></span>
+      Cinza
+    </label>
+
+    <label class="opcao-cor">
+      <input type="radio" name="cor" value="rosa">
+      <span class="bolinha rosa"></span>
+      Rosa
+    </label>
+  </div>
+</div>
+
+<div class="campo">
+  <label>Quantidade</label>
+  <input type="number" name="quantidade" min="1" value="1">
+</div>
+
+
+  <h2>Pagamento</h2>
+
+  <div class="campo">
+    <label>Forma de pagamento</label>
+    <select name="pagamento" required>
+      <option value="">Selecione</option>
+      <option value="credito">Cartão de crédito</option>
+      <option value="pix">Pix</option>
+    </select>
+  </div>
+
+  <!-- CARTÃO -->
+  <div class="campo">
+    <label>Número do cartão</label>
+    <input type="text" name="cartao" placeholder="0000 0000 0000 0000">
+  </div>
+
+  <div class="linha">
+    <div class="campo">
+      <label>Validade</label>
+      <input type="text" name="validade" placeholder="MM/AA">
+    </div>
+
+    <div class="campo">
+      <label>CVV</label>
+      <input type="text" name="cvv" placeholder="123">
+    </div>
+  </div>
+
+  <div class="campo">
+    <label>Parcelamento</label>
+    <select name="parcelas">
+      <option value="1">1x sem juros</option>
+      <option value="2">2x sem juros</option>
+      <option value="3">3x sem juros</option>
+      <option value="6">6x sem juros</option>
+      <option value="12">12x com juros</option>
+    </select>
+  </div>
+
+  <!-- PIX -->
+  <div class="campo">
+    <label>Pagamento via Pix</label>
+    <a href="#" class="link-pix">Pagar com Pix (abrir chave)</a>
+  </div>
+
+  <button class="btn-finalizar">Finalizar compra</button>
+
+</section>
+
+
+</main>
+
+</body>
+</html>
+
+

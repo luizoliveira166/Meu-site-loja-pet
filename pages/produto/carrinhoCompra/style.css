@@ -1,0 +1,274 @@
+ /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f6f6f6;
+  color: #333;
+  border-radius: 3px;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  border-radius: 5px;
+  background-image: url("../../../assets/img/adorable-funny-kitten.jpg");
+  background-size: cover;        /* cobre a tela inteira */
+  background-position: center;   /* centraliza */
+  background-repeat: no-repeat;  /* não repete */
+  flex-direction: column;
+    flex-wrap: nowrap;
+  background-attachment: fixed;  /* opcional: efeito “parallax” */
+  justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #ff7f50, #ffb347);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+    flex-direction: column-reverse
+    
+  
+}
+
+.header h1 {
+  font-size: 1.4rem;
+}
+
+.header p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* LAYOUT */
+.checkout {
+  max-width: 1100px;
+  margin: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ======================
+   PRODUTO / CARROSSEL
+   ====================== */
+
+.produto {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.produto input {
+  display: none;
+}
+
+/* área visual */
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  margin: auto;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* proporção quadrada */
+.carousel::before {
+  content: "";
+  display: block;
+  padding-top: 100%;
+}
+
+.slides {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  width: 300%;
+  transition: transform 0.4s ease;
+}
+
+.slides img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* movimentos */
+#slide1:checked ~ .carousel .slides {
+  transform: translateX(0);
+}
+#slide2:checked ~ .carousel .slides {
+  transform: translateX(-100%);
+}
+#slide3:checked ~ .carousel .slides {
+  transform: translateX(-200%);
+}
+
+/* indicadores */
+.indicadores {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.indicadores label {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#slide1:checked ~ .indicadores label:nth-child(1),
+#slide2:checked ~ .indicadores label:nth-child(2),
+#slide3:checked ~ .indicadores label:nth-child(3) {
+  background: #0b8d14;
+}
+
+/* info produto */
+.info-produto {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.info-produto h2 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.preco {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2ecc71;
+}
+
+/* OPÇÕES DE COR */
+.opcoes-cor {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.opcao-cor {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.opcao-cor input {
+  display: none;
+}
+
+.bolinha {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  display: inline-block;
+}
+
+.bege { background: #f3e2c7; }
+.cinza { background: #d2d2d2; }
+.rosa { background: #f7c2d4; }
+
+/* estado selecionado */
+.opcao-cor input:checked + .bolinha {
+  border-color: #ff7f50;
+  box-shadow: 0 0 0 2px rgba(255,127,80,0.25);
+}
+
+/* ======================
+   FORMULÁRIO
+   ====================== */
+
+.form-checkout {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-checkout h2 {
+  font-size: 1.1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ff7f50;
+  box-shadow: 0 0 0 2px rgba(255,127,80,0.2);
+}
+
+.linha {
+  display: flex;
+  gap: 12px;
+}
+
+/* botão */
+.btn-finalizar {
+  margin-top: 12px;
+  padding: 14px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff7f50, #ffb347);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ======================
+   DESKTOP
+   ====================== */
+
+@media (min-width: 768px) {
+  .checkout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .produto {
+    flex: 1;
+    position: sticky;
+    top: 20px;
+  }
+
+  .form-checkout {
+    flex: 1.2;
+  }
+}
+
+

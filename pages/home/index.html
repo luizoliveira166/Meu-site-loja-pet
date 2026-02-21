@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Loja Pet - Amigo Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--<img src="../../assets/img/pordosolcat.png" alt="pordosolcat"-->
+    <div class="home-card">
+        <!-- cabeçalho com ícone de pet -->
+        <div class="pet-header">
+            <div class="pet-icon">🐾🐶</div>
+            <h1>Amigo Animal</h1>
+            <p>tudo com muito cheiro de mato e ração</p>
+            <div class="decor-paws" aria-hidden="true">🐕 🐈 🦴</div>
+        </div>
+
+        <!-- botões de link para a loja e fale conosco via whatsapp -->
+        <div class="links-pet">
+            <!-- link para a loja -->
+            <a href="#" class="btn-pet" id="link-loja">
+                <span class="btn-emoji">🏷️</span>
+                <span>Conheça a loja</span>
+                <span class="btn-emoji">🛒</span>
+            </a>
+            <!-- link fale conosco via whatsapp -->
+            <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20loja%20pet" 
+               class="btn-pet" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                <span class="btn-emoji">🐾</span>
+                <span>Fale no WhatsApp</span>
+                <span class="btn-emoji">📲</span>
+            </a>
+        </div>
+
+        <!-- bloco newsletter: campo de email + botão enviar -->
+        <div class="newsletter-box">
+            <div class="news-title">
+                <span>✉️</span> 
+                <span>Receba promoções e ossinhos virtuais</span>
+            </div>
+            <form class="form-email" id="newsletterForm">
+                <input type="email" class="campo-email" placeholder="seu@email.com" required>
+                <button type="submit" class="btn-enviar">
+                    <span>Enviar</span>
+                    <span>🐕</span>
+                </button>
+            </form>
+            <p style="font-size:0.85rem; margin-top:0.8rem; color:#9b7a5a;">✶ descontos e novidades no seu e-mail</p>
+        </div>
+
+        <!-- Link extra de WhatsApp em destaque -->
+        <div class="whatsapp-fixo">
+            <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20falar%20sobre%20a%20loja%20pet" 
+               class="whatsapp-link" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                <span>📞</span>
+                <span>Fale direto conosco (WhatsApp)</span>
+                <span>🐩</span>
+            </a>
+        </div>
+
+        <!-- rodapé simples -->
+        <div class="footer-note">
+            🐭🐹  patas e ração - todos os bichos bem-vindos  🐰🦊
+        </div>
+    </div>
+
+    <!-- Script para interação do e-mail -->
+    <script src="script.js"></script>
+</body>
+</html>

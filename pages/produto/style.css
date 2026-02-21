@@ -1,0 +1,146 @@
+ /* RESET */
+ * {
+     margin: 1;
+     padding: 1;
+     box-sizing: border-box;
+     font-family: Arial, sans-serif;
+ }
+
+  
+     /* Fundo com efeito de bolas de pelo */
+ body {
+  min-height: 100vh;
+  margin: 0;
+
+  background-image: url("../../assets/img/freepik__35mm-film-photography-gerar-uma-imagem-de-um-gato-__89050.png");
+  background-size: cover;        /* cobre a tela inteira */
+  background-position: center;   /* centraliza */
+  background-repeat: no-repeat;  /* não repete */
+
+  background-attachment: fixed;  /* opcional: efeito “parallax” */
+}
+
+ 
+
+ /* HEADER */
+ .header {
+     background: white;
+     color: white;
+     border-radius: 5px;
+     
+     padding: 16px;
+     display: flex;
+     background:transparent;
+
+     color:white;
+     text-align: center;
+
+     flex-direction: row-reverse;
+     flex-wrap: wrap;
+     align-content: flex-end;
+     justify-content: flex-end
+ }
+  h1 {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pata {
+  font-size: 2em;   /* 2x maior */
+  color:white;      /* branco */
+  background-color: transparent
+}
+
+
+
+ /* CONTAINER */
+ .container {
+     padding: 5px;
+ }
+
+ /* PRODUTO */
+ .produto {
+     background: white;
+     padding: 16px;
+     border-radius: 10px;
+     text-align: center;
+ }
+
+ .produto img {
+     width: 100%;
+     border-radius: 10px;
+     margin-bottom: 12px;
+ }
+
+ .produto h2 {
+     margin-bottom: 8px;
+ }
+
+ .produto p {
+     margin-bottom: 12px;
+ }
+
+ /* PREÇO */
+ .preco {
+     display: block;
+     font-size: 15px;
+     font-weight: bold;
+     color: #2e7d32;
+     margin-bottom: 16px;
+ }
+
+ /* BOTÃO COMPRAR */
+ .btn-comprar {
+     text-decoration: none;   /* REMOVE o sublinhado */
+     display: inline-block;
+     width: 100%;
+     padding: 14px;
+     background: #2e7d32;
+     color: white;
+     border: none;
+     border-radius: 6px;
+     font-size: 16px;
+     cursor: pointer;
+ }
+
+ .btn-comprar:hover {
+     background: #1b5e20;
+ }
+
+ /* FOOTER */
+ .footer {
+     margin-top: 10px;
+     padding: 12px;
+     text-align: center;
+     background:#fd3232;
+     border-radius: 5px;
+ }
+
+ /* =======================
+   DESKTOP
+======================= */
+ @media (min-width: 768px) {
+
+     .container {
+         max-width: 900px;
+         margin: auto;
+     }
+
+     .produto {
+         display: flex;
+         gap: 20px;
+         align-items: center;
+         text-align: left;
+     }
+
+     .produto img {
+         width: 300px;
+     }
+
+     .btn-comprar {
+         width: 200px;
+         margin-top: 20px;
+     }
+ }
